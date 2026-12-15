@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Junghanの服屋さんSAMPLE</title>
+<title>わたしの服屋さんSAMPLE</title>
 <script>
 // ★ ワーク①　名前とカートはいつまで残る？
 // 保存先を指定し、画面で名前を入力して服をカートにドラッグします。
@@ -37,7 +37,7 @@ const BUDGET = 15000;     // 最初の予算（例 15000）画面でも変更で
 <header class="wrap">
 <div class="mast">
 <input type="search" id="q" placeholder="商品名で検索" aria-label="商品名で検索">
-<h1 id="title">Junghanの服屋さんSAMPLE SITE</h1>
+<h1 id="title">わたしの服屋さんSAMPLE SITE</h1>
 <div class="flex actions"><button class="bare" id="wish" aria-pressed="false">♡ お気に入り</button><button class="bare" id="basket">カート（0）</button></div>
 </div>
 <nav class="tabs" id="nav" aria-label="ショップ"><span class="brand">FUKUYA</span><button aria-pressed="true" data-mode="all">アイテム</button><button data-mode="own">自分の服</button><button data-mode="file">ファイルの服</button><button id="goImport">＋ 商品を読み込む</button></nav>
@@ -203,7 +203,7 @@ function render(){
   $("grid").append(item);
  });
 }
-function setTitle(n){const t=(n||"Junghan")+"の服屋さん";say("title",t);document.title=t;$("owner").value=n}
+function setTitle(n){const t=(n||"わたしの")+"の服屋さんSAMPLE";say("title",t);document.title=t;$("owner").value=n}
 function add(id){
  const x=all.find(a=>a.id===id);if(!x)return;
  cart[id]=(cart[id]||0)+1;renderCart();info(x.name+" をカートに入れました");
