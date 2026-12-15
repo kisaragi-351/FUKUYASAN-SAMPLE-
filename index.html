@@ -203,7 +203,7 @@ function render(){
   $("grid").append(item);
  });
 }
-function setTitle(n){const t=(n||"わたし")+"の服屋さん";say("title",t);document.title=t;$("owner").value=n}
+function setTitle(n){const t=(n||"Junghan")+"の服屋さん";say("title",t);document.title=t;$("owner").value=n}
 function add(id){
  const x=all.find(a=>a.id===id);if(!x)return;
  cart[id]=(cart[id]||0)+1;renderCart();info(x.name+" をカートに入れました");
